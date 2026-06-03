@@ -1,0 +1,5 @@
+// Корневой build-файл. Версию плагина при желании можно поднять —
+// Android Studio сам предложит обновление, если нужно.
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

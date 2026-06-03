@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Незащищённый (HTTP) трафик разрешён ТОЛЬКО для домена избиркома.
+         Для всех остальных адресов остаётся обязательным HTTPS. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">mari-el.izbirkom.ru</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,12 @@
+<!-- ВСТАВИТЬ внутрь <head> в header.php (например, сразу после modern.css).
+     Это серверная вставка — на устройство уходит только готовый HTML. -->
+<link rel="manifest" href="/local/templates/index/assets/pwa/manifest.webmanifest">
+<meta name="theme-color" content="#1a7fc7">
+<link rel="apple-touch-icon" href="/local/templates/index/assets/pwa/icon.svg">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  });
+}
+</script>

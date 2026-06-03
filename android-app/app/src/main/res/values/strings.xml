@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Избирком Марий Эл</string>
+
+    <!-- Адрес сайта (преднастроено). Менять не нужно, если адрес верный. -->
+    <string name="site_url">http://www.mari-el.izbirkom.ru/</string>
+</resources>

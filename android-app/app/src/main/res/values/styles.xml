@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Системная тема Material — без зависимости от AppCompat/AndroidX,
+         поэтому приложение собирается с минимумом библиотек. -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#1a7fc7</item>
+        <item name="android:colorPrimaryDark">#1569a4</item>
+        <item name="android:statusBarColor">#1569a4</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
